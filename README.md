@@ -30,6 +30,12 @@ Amo lavorare con i dati e ho maturato una buona esperienza nell'analisi e nella 
 
 ---
 
+## Altri progetti
+
+*[Software per il tracking delle spese](https://github.com/BTaffetani/Software-tracker-spese/)* | Python
+
+---
+
 ## Come Contattarmi
 
 *   **LinkedIn:** [linkedin.com/in/beatricetaffetani](https://www.linkedin.com/in/beatricetaffetani)
